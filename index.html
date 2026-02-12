@@ -1,0 +1,1152 @@
+<html lang="en"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjY0ZjA3ZDcxOTc5ZjQzODI3MjJhOGRmMzQwNzUzY2UwZmVkOThjYTgiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMTIzMzYzMTc4MDgzNTA0MTU2NSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2IxMzE5YTllNTNkNzk1MTZfaW5kZXguaHRtbC00MjIifSwiZXhwIjoxNzcwOTM2NzMxLCJpYXQiOjE3NzA5MzMxMzEsImFsZyI6IlJTMjU2In0.Vx3YpYxpEHSIYRF5UBvmW2VPWtjvjOvtw-MbWp65dGssvyPfqeIErHM2Fz3K7yX6THS4w18sqHb0kcb2AplSb5UH0zSTK17M6kdzkkclYwPBIa_URuY2haUF7SbTwy1LNKGlYoAy9HfKVwz-_lwfgWaTWzSUHvVnUJVWyeUjorFcSZM6I7zJ_OF9lRelIIuMfz3oTPGNkBEY-mis8QJeSdTTqnzq29NjlSq9YAaWwcWdL0tnDAETb4VaE_-kYR_EykxJgxO_JljnOD51DjKFbVjueFHjiQj0pN3xWllDB1ZBOKgf2IKsKq0C8iIJZywbng7bL7zbCxzT4u-ALf984g","c_b1319a9e53d79516_index.html-422")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeSoto ISD Title I Eagle Planner</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- React and ReactDOM -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
+    <!-- Babel for JSX -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js" crossorigin="anonymous"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest" crossorigin="anonymous"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .eagle-green { background-color: #006A4D; }
+        .eagle-gold { background-color: #FFC72C; }
+        .text-eagle-green { color: #006A4D; }
+        .border-eagle-green { border-color: #006A4D; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.mx-auto{margin-left:auto;margin-right:auto}.mb-4{margin-bottom:1rem}.mt-4{margin-top:1rem}.flex{display:flex}.h-3{height:0.75rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-screen{height:100vh}.w-3{width:0.75rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-full{width:100%}.max-w-4xl{max-width:56rem}.max-w-\[80\%\]{max-width:80%}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-start{justify-content:flex-start}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-tl-none{border-top-left-radius:0px}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-b-4{border-bottom-width:4px}.border-t{border-top-width:1px}.border-\[\#FFC72C\]{--tw-border-opacity:1;border-color:rgb(255 199 44 / var(--tw-border-opacity, 1))}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-\[\#006A4D\]{--tw-bg-opacity:1;background-color:rgb(0 106 77 / var(--tw-bg-opacity, 1))}.bg-\[\#FFC72C\]{--tw-bg-opacity:1;background-color:rgb(255 199 44 / var(--tw-bg-opacity, 1))}.bg-black\/20{background-color:rgb(0 0 0 / 0.2)}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.text-\[10px\]{font-size:10px}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-tighter{letter-spacing:-0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#006A4D\]{--tw-text-opacity:1;color:rgb(0 106 77 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-green-100{--tw-text-opacity:1;color:rgb(220 252 231 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-black:hover{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-\[\#006A4D\]:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(0 106 77 / var(--tw-ring-opacity, 1))}@media (min-width: 768px){.md\:mt-0{margin-top:0px}.md\:flex-row{flex-direction:row}}</style><script>"use strict";
+
+function _typeof(o) { "@babel/helpers - typeof"; return _typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, _typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = _toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function _toPropertyKey(t) { var i = _toPrimitive(t, "string"); return "symbol" == _typeof(i) ? i : i + ""; }
+function _toPrimitive(t, r) { if ("object" != _typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != _typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0); } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t["return"] && (u = t["return"](), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+var _React = React,
+  useState = _React.useState,
+  useEffect = _React.useEffect;
+
+// Simple Icon Component to bridge Lucide
+var Icon = function Icon(_ref) {
+  var name = _ref.name,
+    className = _ref.className;
+  useEffect(function () {
+    if (window.lucide) {
+      window.lucide.createIcons();
+    }
+  }, [name]);
+  return /*#__PURE__*/React.createElement("i", {
+    "data-lucide": name,
+    className: className
+  });
+};
+var App = function App() {
+  var _useState = useState('chat'),
+    _useState2 = _slicedToArray(_useState, 2),
+    activeTab = _useState2[0],
+    setActiveTab = _useState2[1];
+  var _useState3 = useState(false),
+    _useState4 = _slicedToArray(_useState3, 2),
+    isAnalyzing = _useState4[0],
+    setIsAnalyzing = _useState4[1];
+  var _useState5 = useState(null),
+    _useState6 = _slicedToArray(_useState5, 2),
+    analysisResult = _useState6[0],
+    setAnalysisResult = _useState6[1];
+  var _useState7 = useState(false),
+    _useState8 = _slicedToArray(_useState7, 2),
+    showCodeHelper = _useState8[0],
+    setShowCodeHelper = _useState8[1];
+  var _useState9 = useState('Copy App Code'),
+    _useState0 = _slicedToArray(_useState9, 2),
+    copyStatus = _useState0[0],
+    setCopyStatus = _useState0[1];
+  var _useState1 = useState([{
+      id: 1,
+      need: "Math Proficiency Gap",
+      strategy: "Supplemental Math Software",
+      code: "6399",
+      amount: 4500,
+      status: "Allowable",
+      rationale: "Based on 2024 STAAR data showing 15% gap in 3rd grade math. Software provides tiered intervention not provided by state funds."
+    }]),
+    _useState10 = _slicedToArray(_useState1, 2),
+    budgetItems = _useState10[0],
+    setBudgetItems = _useState10[1];
+  var _useState11 = useState({
+      item: '',
+      code: '6300',
+      need: '',
+      amount: '',
+      rationale: ''
+    }),
+    _useState12 = _slicedToArray(_useState11, 2),
+    formData = _useState12[0],
+    setFormData = _useState12[1];
+  useEffect(function () {
+    window.lucide.createIcons();
+  }, [activeTab, isAnalyzing, analysisResult]);
+  var generateRationale = function generateRationale() {
+    if (!formData.item || !formData.need) return;
+    var gen = "The purchase of ".concat(formData.item, " is required to address the identified gap in ").concat(formData.need, ". This is a supplemental resource specifically for Title I students and does not replace services required by state law. It is a reasonable and necessary cost to achieve our CIP goals.");
+    setFormData(_objectSpread(_objectSpread({}, formData), {}, {
+      rationale: gen
+    }));
+  };
+  var handleUploadSim = function handleUploadSim() {
+    setIsAnalyzing(true);
+    setTimeout(function () {
+      setIsAnalyzing(false);
+      setAnalysisResult({
+        score: 74,
+        flags: ["Strategy 1.2: 'Buy more books' is too vague for auditors.", "Compliance Risk: 6411 Travel lacks session list justification.", "Supplanting Warning: Security Guards are typically district-funded safety requirements."],
+        suggestions: ["Change 'Books' to 'Tier 2 Intervention Literacy Kits'.", "Attach Parent Meeting agendas for all 6499 refreshment costs."]
+      });
+    }, 1500);
+  };
+  var handleCopyCode = function handleCopyCode() {
+    var docContent = document.documentElement.outerHTML;
+    var textArea = document.createElement("textarea");
+    textArea.value = docContent;
+    document.body.appendChild(textArea);
+    textArea.select();
+    try {
+      document.execCommand('copy');
+      setCopyStatus('Copied!');
+      setTimeout(function () {
+        return setCopyStatus('Copy App Code');
+      }, 2000);
+    } catch (err) {
+      setCopyStatus('Error copying');
+    }
+    document.body.removeChild(textArea);
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col h-screen overflow-hidden"
+  }, /*#__PURE__*/React.createElement("header", {
+    className: "bg-[#006A4D] text-white p-4 shadow-lg flex flex-col md:flex-row justify-between items-center border-b-4 border-[#FFC72C]"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-3"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#FFC72C] p-2 rounded-full"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "shield-check",
+    className: "w-6 h-6 text-[#006A4D]"
+  })), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h1", {
+    className: "text-xl font-bold uppercase tracking-tight"
+  }, "DeSoto ISD Eagle Planner"), /*#__PURE__*/React.createElement("p", {
+    className: "text-[10px] text-green-100 font-bold uppercase tracking-widest"
+  }, "Title I Compliance Portal"))), /*#__PURE__*/React.createElement("nav", {
+    className: "flex bg-black/20 p-1 rounded-xl mt-4 md:mt-0"
+  }, ['chat', 'analyze', 'budget'].map(function (t) {
+    return /*#__PURE__*/React.createElement("button", {
+      key: t,
+      onClick: function onClick() {
+        return setActiveTab(t);
+      },
+      className: "px-4 py-2 rounded-lg text-xs font-bold transition ".concat(activeTab === t ? 'bg-[#FFC72C] text-[#006A4D]' : 'text-white hover:bg-white/10')
+    }, t === 'chat' ? '1. Advice' : t === 'analyze' ? '2. Audit' : '3. Budget');
+  }))), /*#__PURE__*/React.createElement("main", {
+    className: "flex-1 overflow-hidden flex flex-col bg-slate-50"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border-b px-6 py-2 flex justify-center gap-4 text-[10px] font-black text-slate-400"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: activeTab === 'chat' ? 'text-[#006A4D]' : ''
+  }, "IDENTIFY NEEDS"), /*#__PURE__*/React.createElement(Icon, {
+    name: "chevron-right",
+    className: "w-3 h-3"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: activeTab === 'analyze' ? 'text-[#006A4D]' : ''
+  }, "CHECK COMPLIANCE"), /*#__PURE__*/React.createElement(Icon, {
+    name: "chevron-right",
+    className: "w-3 h-3"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: activeTab === 'budget' ? 'text-[#006A4D]' : ''
+  }, "FINALIZE BUDGET")), activeTab === 'chat' && /*#__PURE__*/React.createElement("div", {
+    className: "flex-1 p-4 max-w-4xl mx-auto w-full flex flex-col"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-blue-50 p-4 rounded-xl mb-4 border border-blue-100 flex gap-3 items-start"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "info",
+    className: "w-5 h-5 text-blue-600 shrink-0"
+  }), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-blue-800 font-medium leading-relaxed"
+  }, /*#__PURE__*/React.createElement("strong", null, "Principal's Guardrail:"), " Federal funds must \"Supplement, not Supplant.\" Ask me if you aren't sure if a cost is allowable in DeSoto ISD.")), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border rounded-2xl flex-1 mb-4 p-6 overflow-y-auto shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex justify-start mb-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-100 p-4 rounded-2xl rounded-tl-none text-sm max-w-[80%]"
+  }, "Hi Principal! I'm your Title I Assistant. Would you like to check if a specific purchase is \"Allowable\" or should we look at your CNA data?"))), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-2"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "text",
+    placeholder: "Ex: Can I buy incentives for student attendance?",
+    className: "flex-1 p-4 rounded-2xl border shadow-sm outline-none focus:ring-2 focus:ring-[#006A4D]"
+  }), /*#__PURE__*/React.createElement("button", {
+    className: "bg-[#006A4D] text-white px-8 rounded-2xl font-bold"
+  }, "Ask"))), activeTab === 'analyze' && /*#__PURE__*/React.createElement("div", {
+    className: "flex-1 p-6 max-w-5xl mx-auto w-full overflow-y-auto"
+  }, !analysisResult ? /*#__PURE__*/React.createElement("div", {
+    className: "h-full flex flex-col items-center justify-center border-4 border-dashed border-slate-200 rounded-3xl bg-white p-12 text-center"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "upload",
+    className: "w-12 h-12 text-slate-300 mb-4"
+  }), /*#__PURE__*/React.createElement("h2", {
+    className: "text-xl font-bold mb-2"
+  }, "Audit Your Draft Plan"), /*#__PURE__*/React.createElement("p", {
+    className: "text-slate-500 text-sm mb-6 max-w-xs"
+  }, "Upload your CIP/CNA file and I will scan for compliance red flags."), /*#__PURE__*/React.createElement("button", {
+    onClick: handleUploadSim,
+    className: "bg-[#006A4D] text-white px-10 py-4 rounded-full font-bold shadow-lg"
+  }, isAnalyzing ? "Scanning..." : "Select File to Upload")) : /*#__PURE__*/React.createElement("div", {
+    className: "space-y-6"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#006A4D] text-white p-6 rounded-2xl flex justify-between items-center shadow-lg border-b-4 border-[#FFC72C]"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+    className: "text-lg font-bold"
+  }, "Audit Health Score: 74%"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs opacity-80 uppercase tracking-widest font-bold"
+  }, "Action Required to meet Compliance")), /*#__PURE__*/React.createElement(Icon, {
+    name: "alert-circle",
+    className: "w-8 h-8 text-[#FFC72C]"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "grid md:grid-cols-2 gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-red-50 p-6 rounded-2xl border-l-4 border-red-500"
+  }, /*#__PURE__*/React.createElement("h4", {
+    className: "text-xs font-black text-red-800 uppercase mb-4 tracking-tighter"
+  }, "Compliance Risks"), analysisResult.flags.map(function (f, i) {
+    return /*#__PURE__*/React.createElement("p", {
+      key: i,
+      className: "text-xs text-red-900 mb-2 font-medium"
+    }, "\u2022 ", f);
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "bg-blue-50 p-6 rounded-2xl border-l-4 border-blue-500"
+  }, /*#__PURE__*/React.createElement("h4", {
+    className: "text-xs font-black text-blue-800 uppercase mb-4 tracking-tighter"
+  }, "Strategic Fixes"), analysisResult.suggestions.map(function (s, i) {
+    return /*#__PURE__*/React.createElement("p", {
+      key: i,
+      className: "text-xs text-blue-900 mb-2 font-medium"
+    }, "\u2022 ", s);
+  }))))), activeTab === 'budget' && /*#__PURE__*/React.createElement("div", {
+    className: "flex-1 p-6 max-w-7xl mx-auto w-full overflow-y-auto"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid lg:grid-cols-3 gap-8"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-white p-6 rounded-2xl border shadow-sm h-fit"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "font-bold text-[#006A4D] mb-4 uppercase text-xs tracking-widest"
+  }, "New Expenditure"), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-4"
+  }, /*#__PURE__*/React.createElement("input", {
+    onChange: function onChange(e) {
+      return setFormData(_objectSpread(_objectSpread({}, formData), {}, {
+        item: e.target.value
+      }));
+    },
+    type: "text",
+    placeholder: "Item Name",
+    className: "w-full p-3 bg-slate-50 border rounded-xl text-sm"
+  }), /*#__PURE__*/React.createElement("select", {
+    className: "w-full p-3 bg-slate-50 border rounded-xl text-sm font-bold"
+  }, /*#__PURE__*/React.createElement("option", null, "6100 - Payroll"), /*#__PURE__*/React.createElement("option", null, "6200 - Professional Services"), /*#__PURE__*/React.createElement("option", null, "6300 - Supplies & Materials"), /*#__PURE__*/React.createElement("option", null, "6400 - Operating Costs")), /*#__PURE__*/React.createElement("textarea", {
+    onChange: function onChange(e) {
+      return setFormData(_objectSpread(_objectSpread({}, formData), {}, {
+        need: e.target.value
+      }));
+    },
+    placeholder: "Describe the CNA Need...",
+    className: "w-full p-3 bg-slate-50 border rounded-xl text-sm",
+    rows: "2"
+  }), /*#__PURE__*/React.createElement("button", {
+    onClick: generateRationale,
+    className: "w-full py-2 text-[10px] font-black border-2 border-[#006A4D] text-[#006A4D] rounded-lg hover:bg-green-50 uppercase"
+  }, "Generate Audit Rationale"), formData.rationale && /*#__PURE__*/React.createElement("div", {
+    className: "p-3 bg-green-50 text-[10px] italic border rounded-lg text-green-800"
+  }, formData.rationale), /*#__PURE__*/React.createElement("button", {
+    className: "w-full bg-[#006A4D] text-white py-4 rounded-xl font-bold shadow-md"
+  }, "Add to Plan"))), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-2 space-y-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-white rounded-2xl border overflow-hidden shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-slate-50 p-4 border-b flex justify-between items-center"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "font-bold text-sm"
+  }, "Title I Budget Draft"), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold text-green-600"
+  }, "Total: $4,500")), /*#__PURE__*/React.createElement("div", {
+    className: "p-4"
+  }, budgetItems.map(function (item) {
+    return /*#__PURE__*/React.createElement("div", {
+      key: item.id,
+      className: "p-4 border rounded-xl mb-3"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "flex justify-between items-start mb-2"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "font-bold text-[#006A4D]"
+    }, item.strategy), /*#__PURE__*/React.createElement("div", {
+      className: "text-[10px] font-bold bg-slate-100 px-2 py-1 rounded"
+    }, item.code)), /*#__PURE__*/React.createElement("p", {
+      className: "text-[11px] text-slate-500 mb-3 italic"
+    }, "\" ", item.rationale, " \""), /*#__PURE__*/React.createElement("div", {
+      className: "flex justify-between items-center border-t pt-2"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "font-bold text-sm text-green-700"
+    }, "$", item.amount.toLocaleString()), /*#__PURE__*/React.createElement("button", {
+      className: "text-[10px] font-bold text-red-500 uppercase"
+    }, "Remove")));
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-[#FFC72C] p-6 rounded-3xl flex flex-col md:flex-row justify-between items-center gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "text-[#006A4D]"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "font-black text-lg"
+  }, "Download Final Report"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-bold opacity-70"
+  }, "Audit-ready document with generated justifications.")), /*#__PURE__*/React.createElement("button", {
+    className: "bg-[#006A4D] text-white px-8 py-3 rounded-xl font-bold flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "download",
+    className: "w-4 h-4"
+  }), " Export PDF")))))), /*#__PURE__*/React.createElement("footer", {
+    className: "bg-white border-t p-3 px-8 flex justify-between items-center"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "shield-check",
+    className: "w-4 h-4 text-[#006A4D]"
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-[10px] font-black text-slate-400 uppercase tracking-widest leading-none"
+  }, "DeSoto ISD \u2022 Federal Programs Portal")), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-4 items-center"
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: handleCopyCode,
+    className: "bg-slate-800 text-white text-[10px] px-3 py-1 rounded font-bold hover:bg-black transition flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "copy",
+    className: "w-3 h-3"
+  }), copyStatus), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-4 text-[10px] font-bold text-[#006A4D] uppercase tracking-tighter"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "#",
+    className: "hover:underline"
+  }, "Contact Support"), /*#__PURE__*/React.createElement("a", {
+    href: "#",
+    className: "hover:underline"
+  }, "TEA Guidelines")))));
+};
+var root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(/*#__PURE__*/React.createElement(App, null));
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfUmVhY3QiLCJSZWFjdCIsInVzZVN0YXRlIiwidXNlRWZmZWN0IiwiSWNvbiIsIl9yZWYiLCJuYW1lIiwiY2xhc3NOYW1lIiwid2luZG93IiwibHVjaWRlIiwiY3JlYXRlSWNvbnMiLCJjcmVhdGVFbGVtZW50IiwiQXBwIiwiX3VzZVN0YXRlIiwiX3VzZVN0YXRlMiIsIl9zbGljZWRUb0FycmF5IiwiYWN0aXZlVGFiIiwic2V0QWN0aXZlVGFiIiwiX3VzZVN0YXRlMyIsIl91c2VTdGF0ZTQiLCJpc0FuYWx5emluZyIsInNldElzQW5hbHl6aW5nIiwiX3VzZVN0YXRlNSIsIl91c2VTdGF0ZTYiLCJhbmFseXNpc1Jlc3VsdCIsInNldEFuYWx5c2lzUmVzdWx0IiwiX3VzZVN0YXRlNyIsIl91c2VTdGF0ZTgiLCJzaG93Q29kZUhlbHBlciIsInNldFNob3dDb2RlSGVscGVyIiwiX3VzZVN0YXRlOSIsIl91c2VTdGF0ZTAiLCJjb3B5U3RhdHVzIiwic2V0Q29weVN0YXR1cyIsIl91c2VTdGF0ZTEiLCJpZCIsIm5lZWQiLCJzdHJhdGVneSIsImNvZGUiLCJhbW91bnQiLCJzdGF0dXMiLCJyYXRpb25hbGUiLCJfdXNlU3RhdGUxMCIsImJ1ZGdldEl0ZW1zIiwic2V0QnVkZ2V0SXRlbXMiLCJfdXNlU3RhdGUxMSIsIml0ZW0iLCJfdXNlU3RhdGUxMiIsImZvcm1EYXRhIiwic2V0Rm9ybURhdGEiLCJnZW5lcmF0ZVJhdGlvbmFsZSIsImdlbiIsImNvbmNhdCIsIl9vYmplY3RTcHJlYWQiLCJoYW5kbGVVcGxvYWRTaW0iLCJzZXRUaW1lb3V0Iiwic2NvcmUiLCJmbGFncyIsInN1Z2dlc3Rpb25zIiwiaGFuZGxlQ29weUNvZGUiLCJkb2NDb250ZW50IiwiZG9jdW1lbnQiLCJkb2N1bWVudEVsZW1lbnQiLCJvdXRlckhUTUwiLCJ0ZXh0QXJlYSIsInZhbHVlIiwiYm9keSIsImFwcGVuZENoaWxkIiwic2VsZWN0IiwiZXhlY0NvbW1hbmQiLCJlcnIiLCJyZW1vdmVDaGlsZCIsIm1hcCIsInQiLCJrZXkiLCJvbkNsaWNrIiwidHlwZSIsInBsYWNlaG9sZGVyIiwiZiIsImkiLCJzIiwib25DaGFuZ2UiLCJlIiwidGFyZ2V0Iiwicm93cyIsInRvTG9jYWxlU3RyaW5nIiwiaHJlZiIsInJvb3QiLCJSZWFjdERPTSIsImNyZWF0ZVJvb3QiLCJnZXRFbGVtZW50QnlJZCIsInJlbmRlciJdLCJzb3VyY2VzIjpbIklubGluZSBCYWJlbCBzY3JpcHQiXSwic291cmNlc0NvbnRlbnQiOlsiXG4gICAgICAgIGNvbnN0IHsgdXNlU3RhdGUsIHVzZUVmZmVjdCB9ID0gUmVhY3Q7XG4gICAgICAgIFxuICAgICAgICAvLyBTaW1wbGUgSWNvbiBDb21wb25lbnQgdG8gYnJpZGdlIEx1Y2lkZVxuICAgICAgICBjb25zdCBJY29uID0gKHsgbmFtZSwgY2xhc3NOYW1lIH0pID0+IHtcbiAgICAgICAgICAgIHVzZUVmZmVjdCgoKSA9PiB7XG4gICAgICAgICAgICAgICAgaWYgKHdpbmRvdy5sdWNpZGUpIHtcbiAgICAgICAgICAgICAgICAgICAgd2luZG93Lmx1Y2lkZS5jcmVhdGVJY29ucygpO1xuICAgICAgICAgICAgICAgIH1cbiAgICAgICAgICAgIH0sIFtuYW1lXSk7XG4gICAgICAgICAgICByZXR1cm4gPGkgZGF0YS1sdWNpZGU9e25hbWV9IGNsYXNzTmFtZT17Y2xhc3NOYW1lfT48L2k+O1xuICAgICAgICB9O1xuXG4gICAgICAgIGNvbnN0IEFwcCA9ICgpID0+IHtcbiAgICAgICAgICAgIGNvbnN0IFthY3RpdmVUYWIsIHNldEFjdGl2ZVRhYl0gPSB1c2VTdGF0ZSgnY2hhdCcpO1xuICAgICAgICAgICAgY29uc3QgW2lzQW5hbHl6aW5nLCBzZXRJc0FuYWx5emluZ10gPSB1c2VTdGF0ZShmYWxzZSk7XG4gICAgICAgICAgICBjb25zdCBbYW5hbHlzaXNSZXN1bHQsIHNldEFuYWx5c2lzUmVzdWx0XSA9IHVzZVN0YXRlKG51bGwpO1xuICAgICAgICAgICAgY29uc3QgW3Nob3dDb2RlSGVscGVyLCBzZXRTaG93Q29kZUhlbHBlcl0gPSB1c2VTdGF0ZShmYWxzZSk7XG4gICAgICAgICAgICBjb25zdCBbY29weVN0YXR1cywgc2V0Q29weVN0YXR1c10gPSB1c2VTdGF0ZSgnQ29weSBBcHAgQ29kZScpO1xuICAgICAgICAgICAgXG4gICAgICAgICAgICBjb25zdCBbYnVkZ2V0SXRlbXMsIHNldEJ1ZGdldEl0ZW1zXSA9IHVzZVN0YXRlKFtcbiAgICAgICAgICAgICAgICB7IGlkOiAxLCBuZWVkOiBcIk1hdGggUHJvZmljaWVuY3kgR2FwXCIsIHN0cmF0ZWd5OiBcIlN1cHBsZW1lbnRhbCBNYXRoIFNvZnR3YXJlXCIsIGNvZGU6IFwiNjM5OVwiLCBhbW91bnQ6IDQ1MDAsIHN0YXR1czogXCJBbGxvd2FibGVcIiwgcmF0aW9uYWxlOiBcIkJhc2VkIG9uIDIwMjQgU1RBQVIgZGF0YSBzaG93aW5nIDE1JSBnYXAgaW4gM3JkIGdyYWRlIG1hdGguIFNvZnR3YXJlIHByb3ZpZGVzIHRpZXJlZCBpbnRlcnZlbnRpb24gbm90IHByb3ZpZGVkIGJ5IHN0YXRlIGZ1bmRzLlwiIH1cbiAgICAgICAgICAgIF0pO1xuICAgICAgICAgICAgY29uc3QgW2Zvcm1EYXRhLCBzZXRGb3JtRGF0YV0gPSB1c2VTdGF0ZSh7IGl0ZW06ICcnLCBjb2RlOiAnNjMwMCcsIG5lZWQ6ICcnLCBhbW91bnQ6ICcnLCByYXRpb25hbGU6ICcnIH0pO1xuXG4gICAgICAgICAgICB1c2VFZmZlY3QoKCkgPT4ge1xuICAgICAgICAgICAgICAgIHdpbmRvdy5sdWNpZGUuY3JlYXRlSWNvbnMoKTtcbiAgICAgICAgICAgIH0sIFthY3RpdmVUYWIsIGlzQW5hbHl6aW5nLCBhbmFseXNpc1Jlc3VsdF0pO1xuXG4gICAgICAgICAgICBjb25zdCBnZW5lcmF0ZVJhdGlvbmFsZSA9ICgpID0+IHtcbiAgICAgICAgICAgICAgICBpZiAoIWZvcm1EYXRhLml0ZW0gfHwgIWZvcm1EYXRhLm5lZWQpIHJldHVybjtcbiAgICAgICAgICAgICAgICBjb25zdCBnZW4gPSBgVGhlIHB1cmNoYXNlIG9mICR7Zm9ybURhdGEuaXRlbX0gaXMgcmVxdWlyZWQgdG8gYWRkcmVzcyB0aGUgaWRlbnRpZmllZCBnYXAgaW4gJHtmb3JtRGF0YS5uZWVkfS4gVGhpcyBpcyBhIHN1cHBsZW1lbnRhbCByZXNvdXJjZSBzcGVjaWZpY2FsbHkgZm9yIFRpdGxlIEkgc3R1ZGVudHMgYW5kIGRvZXMgbm90IHJlcGxhY2Ugc2VydmljZXMgcmVxdWlyZWQgYnkgc3RhdGUgbGF3LiBJdCBpcyBhIHJlYXNvbmFibGUgYW5kIG5lY2Vzc2FyeSBjb3N0IHRvIGFjaGlldmUgb3VyIENJUCBnb2Fscy5gO1xuICAgICAgICAgICAgICAgIHNldEZvcm1EYXRhKHsgLi4uZm9ybURhdGEsIHJhdGlvbmFsZTogZ2VuIH0pO1xuICAgICAgICAgICAgfTtcblxuICAgICAgICAgICAgY29uc3QgaGFuZGxlVXBsb2FkU2ltID0gKCkgPT4ge1xuICAgICAgICAgICAgICAgIHNldElzQW5hbHl6aW5nKHRydWUpO1xuICAgICAgICAgICAgICAgIHNldFRpbWVvdXQoKCkgPT4ge1xuICAgICAgICAgICAgICAgICAgICBzZXRJc0FuYWx5emluZyhmYWxzZSk7XG4gICAgICAgICAgICAgICAgICAgIHNldEFuYWx5c2lzUmVzdWx0KHtcbiAgICAgICAgICAgICAgICAgICAgICAgIHNjb3JlOiA3NCxcbiAgICAgICAgICAgICAgICAgICAgICAgIGZsYWdzOiBbXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgXCJTdHJhdGVneSAxLjI6ICdCdXkgbW9yZSBib29rcycgaXMgdG9vIHZhZ3VlIGZvciBhdWRpdG9ycy5cIixcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICBcIkNvbXBsaWFuY2UgUmlzazogNjQxMSBUcmF2ZWwgbGFja3Mgc2Vzc2lvbiBsaXN0IGp1c3RpZmljYXRpb24uXCIsXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgXCJTdXBwbGFudGluZyBXYXJuaW5nOiBTZWN1cml0eSBHdWFyZHMgYXJlIHR5cGljYWxseSBkaXN0cmljdC1mdW5kZWQgc2FmZXR5IHJlcXVpcmVtZW50cy5cIlxuICAgICAgICAgICAgICAgICAgICAgICAgXSxcbiAgICAgICAgICAgICAgICAgICAgICAgIHN1Z2dlc3Rpb25zOiBbXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgXCJDaGFuZ2UgJ0Jvb2tzJyB0byAnVGllciAyIEludGVydmVudGlvbiBMaXRlcmFjeSBLaXRzJy5cIixcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICBcIkF0dGFjaCBQYXJlbnQgTWVldGluZyBhZ2VuZGFzIGZvciBhbGwgNjQ5OSByZWZyZXNobWVudCBjb3N0cy5cIlxuICAgICAgICAgICAgICAgICAgICAgICAgXVxuICAgICAgICAgICAgICAgICAgICB9KTtcbiAgICAgICAgICAgICAgICB9LCAxNTAwKTtcbiAgICAgICAgICAgIH07XG5cbiAgICAgICAgICAgIGNvbnN0IGhhbmRsZUNvcHlDb2RlID0gKCkgPT4ge1xuICAgICAgICAgICAgICAgIGNvbnN0IGRvY0NvbnRlbnQgPSBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQub3V0ZXJIVE1MO1xuICAgICAgICAgICAgICAgIGNvbnN0IHRleHRBcmVhID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudChcInRleHRhcmVhXCIpO1xuICAgICAgICAgICAgICAgIHRleHRBcmVhLnZhbHVlID0gZG9jQ29udGVudDtcbiAgICAgICAgICAgICAgICBkb2N1bWVudC5ib2R5LmFwcGVuZENoaWxkKHRleHRBcmVhKTtcbiAgICAgICAgICAgICAgICB0ZXh0QXJlYS5zZWxlY3QoKTtcbiAgICAgICAgICAgICAgICB0cnkge1xuICAgICAgICAgICAgICAgICAgICBkb2N1bWVudC5leGVjQ29tbWFuZCgnY29weScpO1xuICAgICAgICAgICAgICAgICAgICBzZXRDb3B5U3RhdHVzKCdDb3BpZWQhJyk7XG4gICAgICAgICAgICAgICAgICAgIHNldFRpbWVvdXQoKCkgPT4gc2V0Q29weVN0YXR1cygnQ29weSBBcHAgQ29kZScpLCAyMDAwKTtcbiAgICAgICAgICAgICAgICB9IGNhdGNoIChlcnIpIHtcbiAgICAgICAgICAgICAgICAgICAgc2V0Q29weVN0YXR1cygnRXJyb3IgY29weWluZycpO1xuICAgICAgICAgICAgICAgIH1cbiAgICAgICAgICAgICAgICBkb2N1bWVudC5ib2R5LnJlbW92ZUNoaWxkKHRleHRBcmVhKTtcbiAgICAgICAgICAgIH07XG5cbiAgICAgICAgICAgIHJldHVybiAoXG4gICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGZsZXgtY29sIGgtc2NyZWVuIG92ZXJmbG93LWhpZGRlblwiPlxuICAgICAgICAgICAgICAgICAgICB7LyogSGVhZGVyICovfVxuICAgICAgICAgICAgICAgICAgICA8aGVhZGVyIGNsYXNzTmFtZT1cImJnLVsjMDA2QTREXSB0ZXh0LXdoaXRlIHAtNCBzaGFkb3ctbGcgZmxleCBmbGV4LWNvbCBtZDpmbGV4LXJvdyBqdXN0aWZ5LWJldHdlZW4gaXRlbXMtY2VudGVyIGJvcmRlci1iLTQgYm9yZGVyLVsjRkZDNzJDXVwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtM1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiYmctWyNGRkM3MkNdIHAtMiByb3VuZGVkLWZ1bGxcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPEljb24gbmFtZT1cInNoaWVsZC1jaGVja1wiIGNsYXNzTmFtZT1cInctNiBoLTYgdGV4dC1bIzAwNkE0RF1cIiAvPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMSBjbGFzc05hbWU9XCJ0ZXh0LXhsIGZvbnQtYm9sZCB1cHBlcmNhc2UgdHJhY2tpbmctdGlnaHRcIj5EZVNvdG8gSVNEIEVhZ2xlIFBsYW5uZXI8L2gxPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJ0ZXh0LVsxMHB4XSB0ZXh0LWdyZWVuLTEwMCBmb250LWJvbGQgdXBwZXJjYXNlIHRyYWNraW5nLXdpZGVzdFwiPlRpdGxlIEkgQ29tcGxpYW5jZSBQb3J0YWw8L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxuYXYgY2xhc3NOYW1lPVwiZmxleCBiZy1ibGFjay8yMCBwLTEgcm91bmRlZC14bCBtdC00IG1kOm10LTBcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICB7WydjaGF0JywgJ2FuYWx5emUnLCAnYnVkZ2V0J10ubWFwKCh0KSA9PiAoXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxidXR0b24ga2V5PXt0fSBvbkNsaWNrPXsoKSA9PiBzZXRBY3RpdmVUYWIodCl9IGNsYXNzTmFtZT17YHB4LTQgcHktMiByb3VuZGVkLWxnIHRleHQteHMgZm9udC1ib2xkIHRyYW5zaXRpb24gJHthY3RpdmVUYWIgPT09IHQgPyAnYmctWyNGRkM3MkNdIHRleHQtWyMwMDZBNERdJyA6ICd0ZXh0LXdoaXRlIGhvdmVyOmJnLXdoaXRlLzEwJ31gfT5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHt0ID09PSAnY2hhdCcgPyAnMS4gQWR2aWNlJyA6IHQgPT09ICdhbmFseXplJyA/ICcyLiBBdWRpdCcgOiAnMy4gQnVkZ2V0J31cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgKSl9XG4gICAgICAgICAgICAgICAgICAgICAgICA8L25hdj5cbiAgICAgICAgICAgICAgICAgICAgPC9oZWFkZXI+XG5cbiAgICAgICAgICAgICAgICAgICAgPG1haW4gY2xhc3NOYW1lPVwiZmxleC0xIG92ZXJmbG93LWhpZGRlbiBmbGV4IGZsZXgtY29sIGJnLXNsYXRlLTUwXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICB7LyogUHJvZ3Jlc3MgKi99XG4gICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImJnLXdoaXRlIGJvcmRlci1iIHB4LTYgcHktMiBmbGV4IGp1c3RpZnktY2VudGVyIGdhcC00IHRleHQtWzEwcHhdIGZvbnQtYmxhY2sgdGV4dC1zbGF0ZS00MDBcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2FjdGl2ZVRhYiA9PT0gJ2NoYXQnID8gJ3RleHQtWyMwMDZBNERdJyA6ICcnfT5JREVOVElGWSBORUVEUzwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8SWNvbiBuYW1lPVwiY2hldnJvbi1yaWdodFwiIGNsYXNzTmFtZT1cInctMyBoLTNcIiAvPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT17YWN0aXZlVGFiID09PSAnYW5hbHl6ZScgPyAndGV4dC1bIzAwNkE0RF0nIDogJyd9PkNIRUNLIENPTVBMSUFOQ0U8L3NwYW4+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPEljb24gbmFtZT1cImNoZXZyb24tcmlnaHRcIiBjbGFzc05hbWU9XCJ3LTMgaC0zXCIgLz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9e2FjdGl2ZVRhYiA9PT0gJ2J1ZGdldCcgPyAndGV4dC1bIzAwNkE0RF0nIDogJyd9PkZJTkFMSVpFIEJVREdFVDwvc3Bhbj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgICAgICAgICAgICAgICB7YWN0aXZlVGFiID09PSAnY2hhdCcgJiYgKFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleC0xIHAtNCBtYXgtdy00eGwgbXgtYXV0byB3LWZ1bGwgZmxleCBmbGV4LWNvbFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImJnLWJsdWUtNTAgcC00IHJvdW5kZWQteGwgbWItNCBib3JkZXIgYm9yZGVyLWJsdWUtMTAwIGZsZXggZ2FwLTMgaXRlbXMtc3RhcnRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxJY29uIG5hbWU9XCJpbmZvXCIgY2xhc3NOYW1lPVwidy01IGgtNSB0ZXh0LWJsdWUtNjAwIHNocmluay0wXCIgLz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRleHQteHMgdGV4dC1ibHVlLTgwMCBmb250LW1lZGl1bSBsZWFkaW5nLXJlbGF4ZWRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3Ryb25nPlByaW5jaXBhbCdzIEd1YXJkcmFpbDo8L3N0cm9uZz4gRmVkZXJhbCBmdW5kcyBtdXN0IFwiU3VwcGxlbWVudCwgbm90IFN1cHBsYW50LlwiIEFzayBtZSBpZiB5b3UgYXJlbid0IHN1cmUgaWYgYSBjb3N0IGlzIGFsbG93YWJsZSBpbiBEZVNvdG8gSVNELlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJiZy13aGl0ZSBib3JkZXIgcm91bmRlZC0yeGwgZmxleC0xIG1iLTQgcC02IG92ZXJmbG93LXktYXV0byBzaGFkb3ctc21cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleCBqdXN0aWZ5LXN0YXJ0IG1iLTRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImJnLXNsYXRlLTEwMCBwLTQgcm91bmRlZC0yeGwgcm91bmRlZC10bC1ub25lIHRleHQtc20gbWF4LXctWzgwJV1cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgSGkgUHJpbmNpcGFsISBJJ20geW91ciBUaXRsZSBJIEFzc2lzdGFudC4gV291bGQgeW91IGxpa2UgdG8gY2hlY2sgaWYgYSBzcGVjaWZpYyBwdXJjaGFzZSBpcyBcIkFsbG93YWJsZVwiIG9yIHNob3VsZCB3ZSBsb29rIGF0IHlvdXIgQ05BIGRhdGE/XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleCBnYXAtMlwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGlucHV0IHR5cGU9XCJ0ZXh0XCIgcGxhY2Vob2xkZXI9XCJFeDogQ2FuIEkgYnV5IGluY2VudGl2ZXMgZm9yIHN0dWRlbnQgYXR0ZW5kYW5jZT9cIiBjbGFzc05hbWU9XCJmbGV4LTEgcC00IHJvdW5kZWQtMnhsIGJvcmRlciBzaGFkb3ctc20gb3V0bGluZS1ub25lIGZvY3VzOnJpbmctMiBmb2N1czpyaW5nLVsjMDA2QTREXVwiIC8+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8YnV0dG9uIGNsYXNzTmFtZT1cImJnLVsjMDA2QTREXSB0ZXh0LXdoaXRlIHB4LTggcm91bmRlZC0yeGwgZm9udC1ib2xkXCI+QXNrPC9idXR0b24+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgKX1cblxuICAgICAgICAgICAgICAgICAgICAgICAge2FjdGl2ZVRhYiA9PT0gJ2FuYWx5emUnICYmIChcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZsZXgtMSBwLTYgbWF4LXctNXhsIG14LWF1dG8gdy1mdWxsIG92ZXJmbG93LXktYXV0b1wiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7IWFuYWx5c2lzUmVzdWx0ID8gKFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJoLWZ1bGwgZmxleCBmbGV4LWNvbCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgYm9yZGVyLTQgYm9yZGVyLWRhc2hlZCBib3JkZXItc2xhdGUtMjAwIHJvdW5kZWQtM3hsIGJnLXdoaXRlIHAtMTIgdGV4dC1jZW50ZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8SWNvbiBuYW1lPVwidXBsb2FkXCIgY2xhc3NOYW1lPVwidy0xMiBoLTEyIHRleHQtc2xhdGUtMzAwIG1iLTRcIiAvPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9XCJ0ZXh0LXhsIGZvbnQtYm9sZCBtYi0yXCI+QXVkaXQgWW91ciBEcmFmdCBQbGFuPC9oMj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJ0ZXh0LXNsYXRlLTUwMCB0ZXh0LXNtIG1iLTYgbWF4LXcteHNcIj5VcGxvYWQgeW91ciBDSVAvQ05BIGZpbGUgYW5kIEkgd2lsbCBzY2FuIGZvciBjb21wbGlhbmNlIHJlZCBmbGFncy48L3A+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiBvbkNsaWNrPXtoYW5kbGVVcGxvYWRTaW19IGNsYXNzTmFtZT1cImJnLVsjMDA2QTREXSB0ZXh0LXdoaXRlIHB4LTEwIHB5LTQgcm91bmRlZC1mdWxsIGZvbnQtYm9sZCBzaGFkb3ctbGdcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAge2lzQW5hbHl6aW5nID8gXCJTY2FubmluZy4uLlwiIDogXCJTZWxlY3QgRmlsZSB0byBVcGxvYWRcIn1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApIDogKFxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzcGFjZS15LTZcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImJnLVsjMDA2QTREXSB0ZXh0LXdoaXRlIHAtNiByb3VuZGVkLTJ4bCBmbGV4IGp1c3RpZnktYmV0d2VlbiBpdGVtcy1jZW50ZXIgc2hhZG93LWxnIGJvcmRlci1iLTQgYm9yZGVyLVsjRkZDNzJDXVwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT1cInRleHQtbGcgZm9udC1ib2xkXCI+QXVkaXQgSGVhbHRoIFNjb3JlOiA3NCU8L2gzPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwidGV4dC14cyBvcGFjaXR5LTgwIHVwcGVyY2FzZSB0cmFja2luZy13aWRlc3QgZm9udC1ib2xkXCI+QWN0aW9uIFJlcXVpcmVkIHRvIG1lZXQgQ29tcGxpYW5jZTwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxJY29uIG5hbWU9XCJhbGVydC1jaXJjbGVcIiBjbGFzc05hbWU9XCJ3LTggaC04IHRleHQtWyNGRkM3MkNdXCIgLz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImdyaWQgbWQ6Z3JpZC1jb2xzLTIgZ2FwLTRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJiZy1yZWQtNTAgcC02IHJvdW5kZWQtMnhsIGJvcmRlci1sLTQgYm9yZGVyLXJlZC01MDBcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoNCBjbGFzc05hbWU9XCJ0ZXh0LXhzIGZvbnQtYmxhY2sgdGV4dC1yZWQtODAwIHVwcGVyY2FzZSBtYi00IHRyYWNraW5nLXRpZ2h0ZXJcIj5Db21wbGlhbmNlIFJpc2tzPC9oND5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHthbmFseXNpc1Jlc3VsdC5mbGFncy5tYXAoKGYsIGkpID0+IDxwIGtleT17aX0gY2xhc3NOYW1lPVwidGV4dC14cyB0ZXh0LXJlZC05MDAgbWItMiBmb250LW1lZGl1bVwiPuKAoiB7Zn08L3A+KX1cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiYmctYmx1ZS01MCBwLTYgcm91bmRlZC0yeGwgYm9yZGVyLWwtNCBib3JkZXItYmx1ZS01MDBcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoNCBjbGFzc05hbWU9XCJ0ZXh0LXhzIGZvbnQtYmxhY2sgdGV4dC1ibHVlLTgwMCB1cHBlcmNhc2UgbWItNCB0cmFja2luZy10aWdodGVyXCI+U3RyYXRlZ2ljIEZpeGVzPC9oND5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHthbmFseXNpc1Jlc3VsdC5zdWdnZXN0aW9ucy5tYXAoKHMsIGkpID0+IDxwIGtleT17aX0gY2xhc3NOYW1lPVwidGV4dC14cyB0ZXh0LWJsdWUtOTAwIG1iLTIgZm9udC1tZWRpdW1cIj7igKIge3N9PC9wPil9XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICl9XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICApfVxuXG4gICAgICAgICAgICAgICAgICAgICAgICB7YWN0aXZlVGFiID09PSAnYnVkZ2V0JyAmJiAoXG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4LTEgcC02IG1heC13LTd4bCBteC1hdXRvIHctZnVsbCBvdmVyZmxvdy15LWF1dG9cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJncmlkIGxnOmdyaWQtY29scy0zIGdhcC04XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImJnLXdoaXRlIHAtNiByb3VuZGVkLTJ4bCBib3JkZXIgc2hhZG93LXNtIGgtZml0XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGgzIGNsYXNzTmFtZT1cImZvbnQtYm9sZCB0ZXh0LVsjMDA2QTREXSBtYi00IHVwcGVyY2FzZSB0ZXh0LXhzIHRyYWNraW5nLXdpZGVzdFwiPk5ldyBFeHBlbmRpdHVyZTwvaDM+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJzcGFjZS15LTRcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGlucHV0IG9uQ2hhbmdlPXsoZSk9PnNldEZvcm1EYXRhKHsuLi5mb3JtRGF0YSwgaXRlbTogZS50YXJnZXQudmFsdWV9KX0gdHlwZT1cInRleHRcIiBwbGFjZWhvbGRlcj1cIkl0ZW0gTmFtZVwiIGNsYXNzTmFtZT1cInctZnVsbCBwLTMgYmctc2xhdGUtNTAgYm9yZGVyIHJvdW5kZWQteGwgdGV4dC1zbVwiIC8+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxzZWxlY3QgY2xhc3NOYW1lPVwidy1mdWxsIHAtMyBiZy1zbGF0ZS01MCBib3JkZXIgcm91bmRlZC14bCB0ZXh0LXNtIGZvbnQtYm9sZFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPG9wdGlvbj42MTAwIC0gUGF5cm9sbDwvb3B0aW9uPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPG9wdGlvbj42MjAwIC0gUHJvZmVzc2lvbmFsIFNlcnZpY2VzPC9vcHRpb24+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8b3B0aW9uPjYzMDAgLSBTdXBwbGllcyAmIE1hdGVyaWFsczwvb3B0aW9uPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPG9wdGlvbj42NDAwIC0gT3BlcmF0aW5nIENvc3RzPC9vcHRpb24+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvc2VsZWN0PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8dGV4dGFyZWEgb25DaGFuZ2U9eyhlKT0+c2V0Rm9ybURhdGEoey4uLmZvcm1EYXRhLCBuZWVkOiBlLnRhcmdldC52YWx1ZX0pfSBwbGFjZWhvbGRlcj1cIkRlc2NyaWJlIHRoZSBDTkEgTmVlZC4uLlwiIGNsYXNzTmFtZT1cInctZnVsbCBwLTMgYmctc2xhdGUtNTAgYm9yZGVyIHJvdW5kZWQteGwgdGV4dC1zbVwiIHJvd3M9XCIyXCI+PC90ZXh0YXJlYT5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiBvbkNsaWNrPXtnZW5lcmF0ZVJhdGlvbmFsZX0gY2xhc3NOYW1lPVwidy1mdWxsIHB5LTIgdGV4dC1bMTBweF0gZm9udC1ibGFjayBib3JkZXItMiBib3JkZXItWyMwMDZBNERdIHRleHQtWyMwMDZBNERdIHJvdW5kZWQtbGcgaG92ZXI6YmctZ3JlZW4tNTAgdXBwZXJjYXNlXCI+R2VuZXJhdGUgQXVkaXQgUmF0aW9uYWxlPC9idXR0b24+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHtmb3JtRGF0YS5yYXRpb25hbGUgJiYgPGRpdiBjbGFzc05hbWU9XCJwLTMgYmctZ3JlZW4tNTAgdGV4dC1bMTBweF0gaXRhbGljIGJvcmRlciByb3VuZGVkLWxnIHRleHQtZ3JlZW4tODAwXCI+e2Zvcm1EYXRhLnJhdGlvbmFsZX08L2Rpdj59XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxidXR0b24gY2xhc3NOYW1lPVwidy1mdWxsIGJnLVsjMDA2QTREXSB0ZXh0LXdoaXRlIHB5LTQgcm91bmRlZC14bCBmb250LWJvbGQgc2hhZG93LW1kXCI+QWRkIHRvIFBsYW48L2J1dHRvbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJsZzpjb2wtc3Bhbi0yIHNwYWNlLXktNFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiYmctd2hpdGUgcm91bmRlZC0yeGwgYm9yZGVyIG92ZXJmbG93LWhpZGRlbiBzaGFkb3ctc21cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJiZy1zbGF0ZS01MCBwLTQgYm9yZGVyLWIgZmxleCBqdXN0aWZ5LWJldHdlZW4gaXRlbXMtY2VudGVyXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8aDMgY2xhc3NOYW1lPVwiZm9udC1ib2xkIHRleHQtc21cIj5UaXRsZSBJIEJ1ZGdldCBEcmFmdDwvaDM+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJ0ZXh0LXhzIGZvbnQtYm9sZCB0ZXh0LWdyZWVuLTYwMFwiPlRvdGFsOiAkNCw1MDA8L3NwYW4+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInAtNFwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAge2J1ZGdldEl0ZW1zLm1hcChpdGVtID0+IChcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGtleT17aXRlbS5pZH0gY2xhc3NOYW1lPVwicC00IGJvcmRlciByb3VuZGVkLXhsIG1iLTNcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGp1c3RpZnktYmV0d2VlbiBpdGVtcy1zdGFydCBtYi0yXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImZvbnQtYm9sZCB0ZXh0LVsjMDA2QTREXVwiPntpdGVtLnN0cmF0ZWd5fTwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJ0ZXh0LVsxMHB4XSBmb250LWJvbGQgYmctc2xhdGUtMTAwIHB4LTIgcHktMSByb3VuZGVkXCI+e2l0ZW0uY29kZX08L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cInRleHQtWzExcHhdIHRleHQtc2xhdGUtNTAwIG1iLTMgaXRhbGljXCI+XCIge2l0ZW0ucmF0aW9uYWxlfSBcIjwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGp1c3RpZnktYmV0d2VlbiBpdGVtcy1jZW50ZXIgYm9yZGVyLXQgcHQtMlwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwiZm9udC1ib2xkIHRleHQtc20gdGV4dC1ncmVlbi03MDBcIj4ke2l0ZW0uYW1vdW50LnRvTG9jYWxlU3RyaW5nKCl9PC9zcGFuPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiBjbGFzc05hbWU9XCJ0ZXh0LVsxMHB4XSBmb250LWJvbGQgdGV4dC1yZWQtNTAwIHVwcGVyY2FzZVwiPlJlbW92ZTwvYnV0dG9uPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkpfVxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImJnLVsjRkZDNzJDXSBwLTYgcm91bmRlZC0zeGwgZmxleCBmbGV4LWNvbCBtZDpmbGV4LXJvdyBqdXN0aWZ5LWJldHdlZW4gaXRlbXMtY2VudGVyIGdhcC00XCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwidGV4dC1bIzAwNkE0RF1cIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9XCJmb250LWJsYWNrIHRleHQtbGdcIj5Eb3dubG9hZCBGaW5hbCBSZXBvcnQ8L2gzPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwidGV4dC14cyBmb250LWJvbGQgb3BhY2l0eS03MFwiPkF1ZGl0LXJlYWR5IGRvY3VtZW50IHdpdGggZ2VuZXJhdGVkIGp1c3RpZmljYXRpb25zLjwvcD5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9kaXY+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxidXR0b24gY2xhc3NOYW1lPVwiYmctWyMwMDZBNERdIHRleHQtd2hpdGUgcHgtOCBweS0zIHJvdW5kZWQteGwgZm9udC1ib2xkIGZsZXggaXRlbXMtY2VudGVyIGdhcC0yXCI+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8SWNvbiBuYW1lPVwiZG93bmxvYWRcIiBjbGFzc05hbWU9XCJ3LTQgaC00XCIgLz4gRXhwb3J0IFBERlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgICl9XG4gICAgICAgICAgICAgICAgICAgIDwvbWFpbj5cblxuICAgICAgICAgICAgICAgICAgICA8Zm9vdGVyIGNsYXNzTmFtZT1cImJnLXdoaXRlIGJvcmRlci10IHAtMyBweC04IGZsZXgganVzdGlmeS1iZXR3ZWVuIGl0ZW1zLWNlbnRlclwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMlwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxJY29uIG5hbWU9XCJzaGllbGQtY2hlY2tcIiBjbGFzc05hbWU9XCJ3LTQgaC00IHRleHQtWyMwMDZBNERdXCIgLz5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJ0ZXh0LVsxMHB4XSBmb250LWJsYWNrIHRleHQtc2xhdGUtNDAwIHVwcGVyY2FzZSB0cmFja2luZy13aWRlc3QgbGVhZGluZy1ub25lXCI+RGVTb3RvIElTRCDigKIgRmVkZXJhbCBQcm9ncmFtcyBQb3J0YWw8L3NwYW4+XG4gICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleCBnYXAtNCBpdGVtcy1jZW50ZXJcIj5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGJ1dHRvbiBcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljaz17aGFuZGxlQ29weUNvZGV9XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT1cImJnLXNsYXRlLTgwMCB0ZXh0LXdoaXRlIHRleHQtWzEwcHhdIHB4LTMgcHktMSByb3VuZGVkIGZvbnQtYm9sZCBob3ZlcjpiZy1ibGFjayB0cmFuc2l0aW9uIGZsZXggaXRlbXMtY2VudGVyIGdhcC0yXCJcbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8SWNvbiBuYW1lPVwiY29weVwiIGNsYXNzTmFtZT1cInctMyBoLTNcIiAvPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7Y29weVN0YXR1c31cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgICAgICAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGdhcC00IHRleHQtWzEwcHhdIGZvbnQtYm9sZCB0ZXh0LVsjMDA2QTREXSB1cHBlcmNhc2UgdHJhY2tpbmctdGlnaHRlclwiPlxuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8YSBocmVmPVwiI1wiIGNsYXNzTmFtZT1cImhvdmVyOnVuZGVybGluZVwiPkNvbnRhY3QgU3VwcG9ydDwvYT5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGEgaHJlZj1cIiNcIiBjbGFzc05hbWU9XCJob3Zlcjp1bmRlcmxpbmVcIj5URUEgR3VpZGVsaW5lczwvYT5cbiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgICAgICAgICAgICA8L2Zvb3Rlcj5cbiAgICAgICAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgICAgICk7XG4gICAgICAgIH07XG5cbiAgICAgICAgY29uc3Qgcm9vdCA9IFJlYWN0RE9NLmNyZWF0ZVJvb3QoZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jvb3QnKSk7XG4gICAgICAgIHJvb3QucmVuZGVyKDxBcHAgLz4pO1xuICAgICJdLCJtYXBwaW5ncyI6Ijs7Ozs7Ozs7Ozs7Ozs7QUFDUSxJQUFBQSxNQUFBLEdBQWdDQyxLQUFLO0VBQTdCQyxRQUFRLEdBQUFGLE1BQUEsQ0FBUkUsUUFBUTtFQUFFQyxTQUFTLEdBQUFILE1BQUEsQ0FBVEcsU0FBUzs7QUFFM0I7QUFDQSxJQUFNQyxJQUFJLEdBQUcsU0FBUEEsSUFBSUEsQ0FBQUMsSUFBQSxFQUE0QjtFQUFBLElBQXRCQyxJQUFJLEdBQUFELElBQUEsQ0FBSkMsSUFBSTtJQUFFQyxTQUFTLEdBQUFGLElBQUEsQ0FBVEUsU0FBUztFQUMzQkosU0FBUyxDQUFDLFlBQU07SUFDWixJQUFJSyxNQUFNLENBQUNDLE1BQU0sRUFBRTtNQUNmRCxNQUFNLENBQUNDLE1BQU0sQ0FBQ0MsV0FBVyxDQUFDLENBQUM7SUFDL0I7RUFDSixDQUFDLEVBQUUsQ0FBQ0osSUFBSSxDQUFDLENBQUM7RUFDVixvQkFBT0wsS0FBQSxDQUFBVSxhQUFBO0lBQUcsZUFBYUwsSUFBSztJQUFDQyxTQUFTLEVBQUVBO0VBQVUsQ0FBSSxDQUFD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</script></head>
+<body class="bg-slate-50">
+    <div id="root"><div class="flex flex-col h-screen overflow-hidden"><header class="bg-[#006A4D] text-white p-4 shadow-lg flex flex-col md:flex-row justify-between items-center border-b-4 border-[#FFC72C]"><div class="flex items-center gap-3"><div class="bg-[#FFC72C] p-2 rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-check" aria-hidden="true" class="lucide lucide-shield-check w-6 h-6 text-[#006A4D]"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg></div><div><h1 class="text-xl font-bold uppercase tracking-tight">DeSoto ISD Eagle Planner</h1><p class="text-[10px] text-green-100 font-bold uppercase tracking-widest">Title I Compliance Portal</p></div></div><nav class="flex bg-black/20 p-1 rounded-xl mt-4 md:mt-0"><button class="px-4 py-2 rounded-lg text-xs font-bold transition bg-[#FFC72C] text-[#006A4D]">1. Advice</button><button class="px-4 py-2 rounded-lg text-xs font-bold transition text-white hover:bg-white/10">2. Audit</button><button class="px-4 py-2 rounded-lg text-xs font-bold transition text-white hover:bg-white/10">3. Budget</button></nav></header><main class="flex-1 overflow-hidden flex flex-col bg-slate-50"><div class="bg-white border-b px-6 py-2 flex justify-center gap-4 text-[10px] font-black text-slate-400"><span class="text-[#006A4D]">IDENTIFY NEEDS</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true" class="lucide lucide-chevron-right w-3 h-3"><path d="m9 18 6-6-6-6"></path></svg><span class="">CHECK COMPLIANCE</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true" class="lucide lucide-chevron-right w-3 h-3"><path d="m9 18 6-6-6-6"></path></svg><span class="">FINALIZE BUDGET</span></div><div class="flex-1 p-4 max-w-4xl mx-auto w-full flex flex-col"><div class="bg-blue-50 p-4 rounded-xl mb-4 border border-blue-100 flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="info" aria-hidden="true" class="lucide lucide-info w-5 h-5 text-blue-600 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg><p class="text-xs text-blue-800 font-medium leading-relaxed"><strong>Principal's Guardrail:</strong> Federal funds must "Supplement, not Supplant." Ask me if you aren't sure if a cost is allowable in DeSoto ISD.</p></div><div class="bg-white border rounded-2xl flex-1 mb-4 p-6 overflow-y-auto shadow-sm"><div class="flex justify-start mb-4"><div class="bg-slate-100 p-4 rounded-2xl rounded-tl-none text-sm max-w-[80%]">Hi Principal! I'm your Title I Assistant. Would you like to check if a specific purchase is "Allowable" or should we look at your CNA data?</div></div></div><div class="flex gap-2"><input type="text" placeholder="Ex: Can I buy incentives for student attendance?" class="flex-1 p-4 rounded-2xl border shadow-sm outline-none focus:ring-2 focus:ring-[#006A4D]"><button class="bg-[#006A4D] text-white px-8 rounded-2xl font-bold">Ask</button></div></div></main><footer class="bg-white border-t p-3 px-8 flex justify-between items-center"><div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-check" aria-hidden="true" class="lucide lucide-shield-check w-4 h-4 text-[#006A4D]"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg><span class="text-[10px] font-black text-slate-400 uppercase tracking-widest leading-none">DeSoto ISD • Federal Programs Portal</span></div><div class="flex gap-4 items-center"><button class="bg-slate-800 text-white text-[10px] px-3 py-1 rounded font-bold hover:bg-black transition flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="copy" aria-hidden="true" class="lucide lucide-copy w-3 h-3"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copy App Code</button><div class="flex gap-4 text-[10px] font-bold text-[#006A4D] uppercase tracking-tighter"><a href="#" class="hover:underline">Contact Support</a><a href="#" class="hover:underline">TEA Guidelines</a></div></div></footer></div></div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+        
+        // Simple Icon Component to bridge Lucide
+        const Icon = ({ name, className }) => {
+            useEffect(() => {
+                if (window.lucide) {
+                    window.lucide.createIcons();
+                }
+            }, [name]);
+            return <i data-lucide={name} className={className}></i>;
+        };
+
+        const App = () => {
+            const [activeTab, setActiveTab] = useState('chat');
+            const [isAnalyzing, setIsAnalyzing] = useState(false);
+            const [analysisResult, setAnalysisResult] = useState(null);
+            const [showCodeHelper, setShowCodeHelper] = useState(false);
+            const [copyStatus, setCopyStatus] = useState('Copy App Code');
+            
+            const [budgetItems, setBudgetItems] = useState([
+                { id: 1, need: "Math Proficiency Gap", strategy: "Supplemental Math Software", code: "6399", amount: 4500, status: "Allowable", rationale: "Based on 2024 STAAR data showing 15% gap in 3rd grade math. Software provides tiered intervention not provided by state funds." }
+            ]);
+            const [formData, setFormData] = useState({ item: '', code: '6300', need: '', amount: '', rationale: '' });
+
+            useEffect(() => {
+                window.lucide.createIcons();
+            }, [activeTab, isAnalyzing, analysisResult]);
+
+            const generateRationale = () => {
+                if (!formData.item || !formData.need) return;
+                const gen = `The purchase of ${formData.item} is required to address the identified gap in ${formData.need}. This is a supplemental resource specifically for Title I students and does not replace services required by state law. It is a reasonable and necessary cost to achieve our CIP goals.`;
+                setFormData({ ...formData, rationale: gen });
+            };
+
+            const handleUploadSim = () => {
+                setIsAnalyzing(true);
+                setTimeout(() => {
+                    setIsAnalyzing(false);
+                    setAnalysisResult({
+                        score: 74,
+                        flags: [
+                            "Strategy 1.2: 'Buy more books' is too vague for auditors.",
+                            "Compliance Risk: 6411 Travel lacks session list justification.",
+                            "Supplanting Warning: Security Guards are typically district-funded safety requirements."
+                        ],
+                        suggestions: [
+                            "Change 'Books' to 'Tier 2 Intervention Literacy Kits'.",
+                            "Attach Parent Meeting agendas for all 6499 refreshment costs."
+                        ]
+                    });
+                }, 1500);
+            };
+
+            const handleCopyCode = () => {
+                const docContent = document.documentElement.outerHTML;
+                const textArea = document.createElement("textarea");
+                textArea.value = docContent;
+                document.body.appendChild(textArea);
+                textArea.select();
+                try {
+                    document.execCommand('copy');
+                    setCopyStatus('Copied!');
+                    setTimeout(() => setCopyStatus('Copy App Code'), 2000);
+                } catch (err) {
+                    setCopyStatus('Error copying');
+                }
+                document.body.removeChild(textArea);
+            };
+
+            return (
+                <div className="flex flex-col h-screen overflow-hidden">
+                    {/* Header */}
+                    <header className="bg-[#006A4D] text-white p-4 shadow-lg flex flex-col md:flex-row justify-between items-center border-b-4 border-[#FFC72C]">
+                        <div className="flex items-center gap-3">
+                            <div className="bg-[#FFC72C] p-2 rounded-full">
+                                <Icon name="shield-check" className="w-6 h-6 text-[#006A4D]" />
+                            </div>
+                            <div>
+                                <h1 className="text-xl font-bold uppercase tracking-tight">DeSoto ISD Eagle Planner</h1>
+                                <p className="text-[10px] text-green-100 font-bold uppercase tracking-widest">Title I Compliance Portal</p>
+                            </div>
+                        </div>
+                        <nav className="flex bg-black/20 p-1 rounded-xl mt-4 md:mt-0">
+                            {['chat', 'analyze', 'budget'].map((t) => (
+                                <button key={t} onClick={() => setActiveTab(t)} className={`px-4 py-2 rounded-lg text-xs font-bold transition ${activeTab === t ? 'bg-[#FFC72C] text-[#006A4D]' : 'text-white hover:bg-white/10'}`}>
+                                    {t === 'chat' ? '1. Advice' : t === 'analyze' ? '2. Audit' : '3. Budget'}
+                                </button>
+                            ))}
+                        </nav>
+                    </header>
+
+                    <main className="flex-1 overflow-hidden flex flex-col bg-slate-50">
+                        {/* Progress */}
+                        <div className="bg-white border-b px-6 py-2 flex justify-center gap-4 text-[10px] font-black text-slate-400">
+                            <span className={activeTab === 'chat' ? 'text-[#006A4D]' : ''}>IDENTIFY NEEDS</span>
+                            <Icon name="chevron-right" className="w-3 h-3" />
+                            <span className={activeTab === 'analyze' ? 'text-[#006A4D]' : ''}>CHECK COMPLIANCE</span>
+                            <Icon name="chevron-right" className="w-3 h-3" />
+                            <span className={activeTab === 'budget' ? 'text-[#006A4D]' : ''}>FINALIZE BUDGET</span>
+                        </div>
+
+                        {activeTab === 'chat' && (
+                            <div className="flex-1 p-4 max-w-4xl mx-auto w-full flex flex-col">
+                                <div className="bg-blue-50 p-4 rounded-xl mb-4 border border-blue-100 flex gap-3 items-start">
+                                    <Icon name="info" className="w-5 h-5 text-blue-600 shrink-0" />
+                                    <p className="text-xs text-blue-800 font-medium leading-relaxed">
+                                        <strong>Principal's Guardrail:</strong> Federal funds must "Supplement, not Supplant." Ask me if you aren't sure if a cost is allowable in DeSoto ISD.
+                                    </p>
+                                </div>
+                                <div className="bg-white border rounded-2xl flex-1 mb-4 p-6 overflow-y-auto shadow-sm">
+                                    <div className="flex justify-start mb-4">
+                                        <div className="bg-slate-100 p-4 rounded-2xl rounded-tl-none text-sm max-w-[80%]">
+                                            Hi Principal! I'm your Title I Assistant. Would you like to check if a specific purchase is "Allowable" or should we look at your CNA data?
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="flex gap-2">
+                                    <input type="text" placeholder="Ex: Can I buy incentives for student attendance?" className="flex-1 p-4 rounded-2xl border shadow-sm outline-none focus:ring-2 focus:ring-[#006A4D]" />
+                                    <button className="bg-[#006A4D] text-white px-8 rounded-2xl font-bold">Ask</button>
+                                </div>
+                            </div>
+                        )}
+
+                        {activeTab === 'analyze' && (
+                            <div className="flex-1 p-6 max-w-5xl mx-auto w-full overflow-y-auto">
+                                {!analysisResult ? (
+                                    <div className="h-full flex flex-col items-center justify-center border-4 border-dashed border-slate-200 rounded-3xl bg-white p-12 text-center">
+                                        <Icon name="upload" className="w-12 h-12 text-slate-300 mb-4" />
+                                        <h2 className="text-xl font-bold mb-2">Audit Your Draft Plan</h2>
+                                        <p className="text-slate-500 text-sm mb-6 max-w-xs">Upload your CIP/CNA file and I will scan for compliance red flags.</p>
+                                        <button onClick={handleUploadSim} className="bg-[#006A4D] text-white px-10 py-4 rounded-full font-bold shadow-lg">
+                                            {isAnalyzing ? "Scanning..." : "Select File to Upload"}
+                                        </button>
+                                    </div>
+                                ) : (
+                                    <div className="space-y-6">
+                                        <div className="bg-[#006A4D] text-white p-6 rounded-2xl flex justify-between items-center shadow-lg border-b-4 border-[#FFC72C]">
+                                            <div>
+                                                <h3 className="text-lg font-bold">Audit Health Score: 74%</h3>
+                                                <p className="text-xs opacity-80 uppercase tracking-widest font-bold">Action Required to meet Compliance</p>
+                                            </div>
+                                            <Icon name="alert-circle" className="w-8 h-8 text-[#FFC72C]" />
+                                        </div>
+                                        <div className="grid md:grid-cols-2 gap-4">
+                                            <div className="bg-red-50 p-6 rounded-2xl border-l-4 border-red-500">
+                                                <h4 className="text-xs font-black text-red-800 uppercase mb-4 tracking-tighter">Compliance Risks</h4>
+                                                {analysisResult.flags.map((f, i) => <p key={i} className="text-xs text-red-900 mb-2 font-medium">• {f}</p>)}
+                                            </div>
+                                            <div className="bg-blue-50 p-6 rounded-2xl border-l-4 border-blue-500">
+                                                <h4 className="text-xs font-black text-blue-800 uppercase mb-4 tracking-tighter">Strategic Fixes</h4>
+                                                {analysisResult.suggestions.map((s, i) => <p key={i} className="text-xs text-blue-900 mb-2 font-medium">• {s}</p>)}
+                                            </div>
+                                        </div>
+                                    </div>
+                                )}
+                            </div>
+                        )}
+
+                        {activeTab === 'budget' && (
+                            <div className="flex-1 p-6 max-w-7xl mx-auto w-full overflow-y-auto">
+                                <div className="grid lg:grid-cols-3 gap-8">
+                                    <div className="bg-white p-6 rounded-2xl border shadow-sm h-fit">
+                                        <h3 className="font-bold text-[#006A4D] mb-4 uppercase text-xs tracking-widest">New Expenditure</h3>
+                                        <div className="space-y-4">
+                                            <input onChange={(e)=>setFormData({...formData, item: e.target.value})} type="text" placeholder="Item Name" className="w-full p-3 bg-slate-50 border rounded-xl text-sm" />
+                                            <select className="w-full p-3 bg-slate-50 border rounded-xl text-sm font-bold">
+                                                <option>6100 - Payroll</option>
+                                                <option>6200 - Professional Services</option>
+                                                <option>6300 - Supplies & Materials</option>
+                                                <option>6400 - Operating Costs</option>
+                                            </select>
+                                            <textarea onChange={(e)=>setFormData({...formData, need: e.target.value})} placeholder="Describe the CNA Need..." className="w-full p-3 bg-slate-50 border rounded-xl text-sm" rows="2"></textarea>
+                                            <button onClick={generateRationale} className="w-full py-2 text-[10px] font-black border-2 border-[#006A4D] text-[#006A4D] rounded-lg hover:bg-green-50 uppercase">Generate Audit Rationale</button>
+                                            {formData.rationale && <div className="p-3 bg-green-50 text-[10px] italic border rounded-lg text-green-800">{formData.rationale}</div>}
+                                            <button className="w-full bg-[#006A4D] text-white py-4 rounded-xl font-bold shadow-md">Add to Plan</button>
+                                        </div>
+                                    </div>
+                                    <div className="lg:col-span-2 space-y-4">
+                                        <div className="bg-white rounded-2xl border overflow-hidden shadow-sm">
+                                            <div className="bg-slate-50 p-4 border-b flex justify-between items-center">
+                                                <h3 className="font-bold text-sm">Title I Budget Draft</h3>
+                                                <span className="text-xs font-bold text-green-600">Total: $4,500</span>
+                                            </div>
+                                            <div className="p-4">
+                                                {budgetItems.map(item => (
+                                                    <div key={item.id} className="p-4 border rounded-xl mb-3">
+                                                        <div className="flex justify-between items-start mb-2">
+                                                            <div className="font-bold text-[#006A4D]">{item.strategy}</div>
+                                                            <div className="text-[10px] font-bold bg-slate-100 px-2 py-1 rounded">{item.code}</div>
+                                                        </div>
+                                                        <p className="text-[11px] text-slate-500 mb-3 italic">" {item.rationale} "</p>
+                                                        <div className="flex justify-between items-center border-t pt-2">
+                                                            <span className="font-bold text-sm text-green-700">${item.amount.toLocaleString()}</span>
+                                                            <button className="text-[10px] font-bold text-red-500 uppercase">Remove</button>
+                                                        </div>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </div>
+                                        <div className="bg-[#FFC72C] p-6 rounded-3xl flex flex-col md:flex-row justify-between items-center gap-4">
+                                            <div className="text-[#006A4D]">
+                                                <h3 className="font-black text-lg">Download Final Report</h3>
+                                                <p className="text-xs font-bold opacity-70">Audit-ready document with generated justifications.</p>
+                                            </div>
+                                            <button className="bg-[#006A4D] text-white px-8 py-3 rounded-xl font-bold flex items-center gap-2">
+                                                <Icon name="download" className="w-4 h-4" /> Export PDF
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        )}
+                    </main>
+
+                    <footer className="bg-white border-t p-3 px-8 flex justify-between items-center">
+                        <div className="flex items-center gap-2">
+                            <Icon name="shield-check" className="w-4 h-4 text-[#006A4D]" />
+                            <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest leading-none">DeSoto ISD • Federal Programs Portal</span>
+                        </div>
+                        <div className="flex gap-4 items-center">
+                             <button 
+                                onClick={handleCopyCode}
+                                className="bg-slate-800 text-white text-[10px] px-3 py-1 rounded font-bold hover:bg-black transition flex items-center gap-2"
+                             >
+                                <Icon name="copy" className="w-3 h-3" />
+                                {copyStatus}
+                             </button>
+                            <div className="flex gap-4 text-[10px] font-bold text-[#006A4D] uppercase tracking-tighter">
+                                <a href="#" className="hover:underline">Contact Support</a>
+                                <a href="#" className="hover:underline">TEA Guidelines</a>
+                            </div>
+                        </div>
+                    </footer>
+                </div>
+            );
+        };
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+
+</body></html>
